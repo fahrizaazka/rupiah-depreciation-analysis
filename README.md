@@ -215,8 +215,4 @@ The Python notebooks support reproduction of the data processing and analytical 
 
 Accounting Student 
 
-Financial Analysis & Data Analytics
-
-Independent Portfolio Project
-
 December 2026
